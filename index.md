@@ -25,8 +25,15 @@ I am now a fourth-year PhD candidate at the joint program between Dalian Univers
 
 {% include_relative _includes/publications.md %}
 
+, 
 
 - Other Metioned Papers
+    - Pengyue Jia, Shida Yan, Shunyu Liu, **Yingyi Zhang**, Leszek Rutkowski, Chenyang Lyu and Dacheng Tao
+    **[Recall Begets Recall: Recurrent Memory Ranking for Personalized LLMs](https://zhang-yingyi.github.io/)**. 
+    *<i style="color:#e74d3c">Accepted at ICLR'27</i>*
+    - Jiancheng Dong, Pengyue Jia, **Yingyi Zhang**, Haotian Nan, Chao Zhang, Jingyu Peng, Tianbo Huang, Lihua Zhang, Xiaopeng Li, Wanyu Wang and Xiangyu Zhao
+    **[LayerExit: Adaptive Intermediate-Layer Exiting for Context Compression](https://zhang-yingyi.github.io/)**. 
+    *<i style="color:#e74d3c">Accepted at AAAI'27</i>*
     - Pengyue Jia, Derong Xu, **Yingyi Zhang**, Xiaopeng Li, Wenlin Zhang, Yi Wen, Liu Lan, Yuanshao Zhu, Xuetao Wei, Wanyu Wang and Xiangyu Zhao
     **[GeoRouter: Dynamic Paradigm Routing for Worldwide Image Geolocalization](https://arxiv.org/abs/2603.24376)**. 
     *<i style="color:#e74d3c">Accepted at NIPS'26</i>*
