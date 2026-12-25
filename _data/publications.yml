@@ -1,8 +1,8 @@
 main:
   - title: "RAGR: Review-Augmented Generative Recommendation"
     authors:  <strong>Yingyi Zhang</strong>, Junyi Li, Yejing Wang, Wenlin Zhang, Xiaowei Qian, Sheng Zhang, Binhao Wang, Yue Feng, Yichao Wang, Yong Liu, Kaidi Xu, Xiangyu Zhao, Xianneng Li
-    conference_short: WSDM-Findings
-    conference: The Findings of 20th ACM International Conference on Web Search and Data Mining <strong>(WSDM'27)</strong>, 2027.
+    conference_short: WSDM
+    conference: The 20th ACM International Conference on Web Search and Data Mining <strong>(WSDM'27)</strong>, 2027.
     pdf: https://arxiv.org/abs/2605.17267 
     code: https://github.com/Zhang-Yingyi/RAGR
     # bibtex: https://bib.yliu.me/MICCAI23.txt
